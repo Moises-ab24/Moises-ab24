@@ -44,11 +44,11 @@ Desde aplicaciones web hasta sistemas completos.
 
 **Backend & Databases**
 
-![Skills](https://skillicons.dev/icons?i=nodejs,firebase,supabase, postgresql)
+![Skills](https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres)
 
 **Cloud, DevOps & Tooling**
 
-![Skills](https://skillicons.dev/icons?i=cloudflare,git,github,linux,vscode,figma,notion)
+![Skills](https://skillicons.dev/icons?i=cloudflare,gcp,git,github,linux,vscode,figma,notion)
 
 </div>
 
