@@ -44,7 +44,7 @@ Desde aplicaciones web hasta sistemas completos.
 
 **Backend & Databases**
 
-![Skills](https://skillicons.dev/icons?i=nodejs,firebase,supabase)
+![Skills](https://skillicons.dev/icons?i=nodejs,firebase,supabase, postgresql)
 
 **Cloud, DevOps & Tooling**
 
