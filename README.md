@@ -12,7 +12,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Scrinex-0891b2?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a1929)](https://scrinex.pages.dev)
-[![Email](https://img.shields.io/badge/Email-moi24ad%40gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1929)](mailto:moi24ad@gmail.com)
+[![Email](https://img.shields.io/badge/Email-moises.abarca.alvarado%40gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1929)](mailto:moises.abarca.alvarado@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Moises--ab24-22d3ee?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1929)](https://github.com/Moises-ab24)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Moises%20Abarca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0a1929)](https://www.linkedin.com/in/moises-abarca-alvarado/)
 
